@@ -1,0 +1,1 @@
+Welcome to the Viacoin DNS seeder wiki
