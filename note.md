@@ -1,0 +1,1 @@
+```~/bitcoin-seeder# ./dnsseed -h seed.viacoin.net -n seeder-1.viacoin.net -m info@viacoin.net -a 95.179.185.46```
